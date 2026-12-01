@@ -1,0 +1,970 @@
+{
+  "exported_at": "2026-12-01T14:07:02.182044+00:00",
+  "categories": [
+    {
+      "id": "29bfb2f7-46e2-4ce9-8126-d1ade07be114",
+      "name": "BAGS",
+      "slug": "bags",
+      "description": "",
+      "image_url": "/uploads/78437239e2454be68fdb4bb32a041cb9.png",
+      "parent_id": null,
+      "is_published": true,
+      "is_nav_visible": true,
+      "is_home_visible": false,
+      "display_order": 0,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "name": "kurthis",
+      "slug": "kurthis",
+      "description": "",
+      "image_url": "/uploads/9b9b4de1d7924c12b69e623b2312ebda.jpeg",
+      "parent_id": null,
+      "is_published": true,
+      "is_nav_visible": true,
+      "is_home_visible": false,
+      "display_order": 0,
+      "seo_title": null,
+      "seo_description": null
+    }
+  ],
+  "products": [
+    {
+      "id": "b4b1c38e-c247-4cce-b647-b0634c4e8d88",
+      "name": "Coin purse ",
+      "slug": "coin-purse-456652",
+      "sku": "1005",
+      "description": "",
+      "specifications": {},
+      "selling_price": "175.00",
+      "original_price": "249.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "29bfb2f7-46e2-4ce9-8126-d1ade07be114",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "a6df8a91-93b8-4013-8a76-1f8f778c8d24",
+      "name": "Coin purse ",
+      "slug": "coin-purse-f8838f",
+      "sku": "1004",
+      "description": "Coin purse ",
+      "specifications": {},
+      "selling_price": "175.00",
+      "original_price": "250.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "29bfb2f7-46e2-4ce9-8126-d1ade07be114",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "cd8fd518-e4af-4c8a-a218-33821d37238c",
+      "name": "Designer party wear bag ",
+      "slug": "designer-party-wear-bag-b72998",
+      "sku": "1003",
+      "description": "Designer party wear bag ",
+      "specifications": {},
+      "selling_price": "249.00",
+      "original_price": "349.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "29bfb2f7-46e2-4ce9-8126-d1ade07be114",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "a18e4f82-aa06-4ca3-89e9-3e5e6f8908a5",
+      "name": "Designer party wear bag ",
+      "slug": "designer-party-wear-bag",
+      "sku": "1002",
+      "description": "Designer party wear bag ",
+      "specifications": {},
+      "selling_price": "249.00",
+      "original_price": "349.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "29bfb2f7-46e2-4ce9-8126-d1ade07be114",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "d56a9c1e-d574-44f1-bb09-f52cd595aeea",
+      "name": "Coin purse",
+      "slug": "coin-purse",
+      "sku": "1001",
+      "description": "Velvet purse",
+      "specifications": {},
+      "selling_price": "175.00",
+      "original_price": "250.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "29bfb2f7-46e2-4ce9-8126-d1ade07be114",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "fdee691f-5a00-45ef-81d6-a43a84f189e4",
+      "name": "BLUE ",
+      "slug": "blue",
+      "sku": "124",
+      "description": "BLUE KURTHII",
+      "specifications": {},
+      "selling_price": "799.00",
+      "original_price": "999.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "5d84edec-5030-43e1-954b-ec4558004ef8",
+      "name": "PRINTED KURTHI",
+      "slug": "printed-kurthi-36d889",
+      "sku": "123",
+      "description": "PRINTED KURTHII",
+      "specifications": {},
+      "selling_price": "999.00",
+      "original_price": "1200.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "1a2017b3-fc65-4598-9320-91609c658b05",
+      "name": "IKKATH PRINTED KURTHI",
+      "slug": "ikkath-printed-kurthi",
+      "sku": "121",
+      "description": "BEAUTIFUL IKKATH PRINTED KURTHI",
+      "specifications": {},
+      "selling_price": "699.00",
+      "original_price": "999.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "ed3c05ec-7d0e-4b85-ae38-c18c5629900a",
+      "name": "BLACK PRINTED KURTHI OR FROCK",
+      "slug": "black-printed-kurthi-or-frock",
+      "sku": "122",
+      "description": "BEAUTIFUL BLACK PRINTED KURTHI OR FROCK",
+      "specifications": {},
+      "selling_price": "1200.00",
+      "original_price": "1700.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "dd880dec-228d-42bd-a8c1-d9c5ca434612",
+      "name": "PRINTED KURTHI ",
+      "slug": "printed-kurthi-aa7fcb",
+      "sku": "120",
+      "description": "BEAUTIFUL PRINTED KURTHI OR FROCK ",
+      "specifications": {},
+      "selling_price": "1300.00",
+      "original_price": "1700.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "1fd898ec-15f5-41bd-a0af-26c852e06ce7",
+      "name": "BEAUTIFUL WHITE FROCK ",
+      "slug": "beautiful-white-frock",
+      "sku": "119",
+      "description": "BEAUTIFUL WHITE KURTHI OR FROCK ",
+      "specifications": {},
+      "selling_price": "1300.00",
+      "original_price": "1700.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "e756da9b-b627-4311-8c75-2acd0b31e0ae",
+      "name": "BLACK PLAIN CASUAL KURTHI",
+      "slug": "black-plain-casual-kurthi",
+      "sku": "118",
+      "description": "BLACK CASUAL KURTHII",
+      "specifications": {},
+      "selling_price": "899.00",
+      "original_price": "1099.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "205762b5-9464-4bc5-863b-27f4d16d4ece",
+      "name": "PRINTED KURTHI",
+      "slug": "printed-kurthi",
+      "sku": "117",
+      "description": "BEAUTIFUL PRINTED KURTHI",
+      "specifications": {},
+      "selling_price": "1200.00",
+      "original_price": "1500.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "2c0e9b15-d1c5-4068-8040-919c387478e6",
+      "name": "IKATH PRINTED KURTHI",
+      "slug": "ikath-printed-kurthi",
+      "sku": "116",
+      "description": " IKKATH PRINTED CASUAL KURTHI WITH COMFORTABLE FABRIC",
+      "specifications": {},
+      "selling_price": "1100.00",
+      "original_price": "999.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "d14cc99e-1f1e-4ac9-82d3-c65285f75300",
+      "name": "PRINTED COTTON KURTHI",
+      "slug": "printed-cotton-kurthi",
+      "sku": "115",
+      "description": "CASUAL KURTHI AND BREATHABLE FABRIC ",
+      "specifications": {},
+      "selling_price": "999.00",
+      "original_price": "699.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "41bc5316-17f4-41ca-8220-97f5a83e1909",
+      "name": "OLIVE GREEN FLORAL PRINTED KURTHI",
+      "slug": "olive-green-floral-printed-kurthi",
+      "sku": "114",
+      "description": "BEAUTIFUL OILVE GREEN PRINTED FLORAL KURTHI",
+      "specifications": {},
+      "selling_price": "1200.00",
+      "original_price": "999.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "95a1c39e-8c27-4aba-9210-a397cb595f46",
+      "name": "BEAUTIFUL FLORAL PINK KURTHI",
+      "slug": "beautiful-floral-pink-kurthi",
+      "sku": "113",
+      "description": "FLORAL PRINTED KURTHI",
+      "specifications": {},
+      "selling_price": "1300.00",
+      "original_price": "999.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "7ec7b2b8-b623-413f-84ea-94478bafb4cc",
+      "name": "CASUAL BLUE KURTHI",
+      "slug": "casual-blue-kurthi",
+      "sku": "112",
+      "description": "CASUAL COTTON KURTHI",
+      "specifications": {},
+      "selling_price": "999.00",
+      "original_price": "699.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "137fb6fe-7c5a-4cb5-af7a-582443a96331",
+      "name": "AJRAKH PRINTED KURTHI",
+      "slug": "ajrakh-printed-kurthi",
+      "sku": "111",
+      "description": "BEAUTIFUL AJRAKH PRINTED KURTHII",
+      "specifications": {},
+      "selling_price": "1500.00",
+      "original_price": "1200.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    },
+    {
+      "id": "d6ee8f5a-af7c-4909-92f6-7319b576f528",
+      "name": "Haltered neck printed kurthi",
+      "slug": "haltered-neck-printed-kurthi",
+      "sku": "001",
+      "description": "beautiful floral printed haltered neck kurthi",
+      "specifications": {},
+      "selling_price": "1200.00",
+      "original_price": "999.00",
+      "status": "published",
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_best_seller": false,
+      "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
+      "subcategory_id": null,
+      "seo_title": null,
+      "seo_description": null
+    }
+  ],
+  "product_variants": [
+    {
+      "id": "1f8c4d95-90e6-4fd9-9154-d6ae2cac3cc2",
+      "product_id": "137fb6fe-7c5a-4cb5-af7a-582443a96331",
+      "sku": "111-01",
+      "attributes": {
+        "size": "M, L, XL"
+      },
+      "selling_price": "1500.00",
+      "original_price": "1200.00",
+      "is_active": true
+    },
+    {
+      "id": "c271a62b-877d-4185-bad8-ce1f854eebf5",
+      "product_id": "1a2017b3-fc65-4598-9320-91609c658b05",
+      "sku": "121-01",
+      "attributes": {
+        "size": "M, L, XL"
+      },
+      "selling_price": "699.00",
+      "original_price": "999.00",
+      "is_active": true
+    },
+    {
+      "id": "4de0db6c-a679-4653-b165-4ba7c827cbe6",
+      "product_id": "1fd898ec-15f5-41bd-a0af-26c852e06ce7",
+      "sku": "119-01",
+      "attributes": {
+        "size": "M, L, XL"
+      },
+      "selling_price": "1300.00",
+      "original_price": "1700.00",
+      "is_active": true
+    },
+    {
+      "id": "543b11df-7969-4c0b-875e-dbe9ab3b59af",
+      "product_id": "205762b5-9464-4bc5-863b-27f4d16d4ece",
+      "sku": "117-01",
+      "attributes": {
+        "size": "M, L, XL"
+      },
+      "selling_price": "1200.00",
+      "original_price": "1500.00",
+      "is_active": true
+    },
+    {
+      "id": "8da57544-e17f-404f-97d0-d7b72846b236",
+      "product_id": "2c0e9b15-d1c5-4068-8040-919c387478e6",
+      "sku": "116-01",
+      "attributes": {
+        "size": ""
+      },
+      "selling_price": "1100.00",
+      "original_price": "999.00",
+      "is_active": true
+    },
+    {
+      "id": "06dcef0b-6d82-4c0d-91ad-cfa7266e00ec",
+      "product_id": "41bc5316-17f4-41ca-8220-97f5a83e1909",
+      "sku": "114-01",
+      "attributes": {
+        "size": "M, L, XL"
+      },
+      "selling_price": "1200.00",
+      "original_price": "999.00",
+      "is_active": true
+    },
+    {
+      "id": "c6a4c07c-17ee-4b83-907b-1664445489ad",
+      "product_id": "5d84edec-5030-43e1-954b-ec4558004ef8",
+      "sku": "123-01",
+      "attributes": {
+        "size": "Standard"
+      },
+      "selling_price": "999.00",
+      "original_price": "1200.00",
+      "is_active": true
+    },
+    {
+      "id": "86a11ec6-4416-41cb-a11a-c98249a7480e",
+      "product_id": "7ec7b2b8-b623-413f-84ea-94478bafb4cc",
+      "sku": "112-01",
+      "attributes": {
+        "size": ""
+      },
+      "selling_price": "999.00",
+      "original_price": "699.00",
+      "is_active": true
+    },
+    {
+      "id": "6e7e1b4f-7e6f-465e-80ca-cfc4c0d786bb",
+      "product_id": "95a1c39e-8c27-4aba-9210-a397cb595f46",
+      "sku": "113-01",
+      "attributes": {
+        "size": "M, L, XL"
+      },
+      "selling_price": "1300.00",
+      "original_price": "999.00",
+      "is_active": true
+    },
+    {
+      "id": "bb5401d9-a7ac-429b-ab91-d57e70e8df17",
+      "product_id": "a18e4f82-aa06-4ca3-89e9-3e5e6f8908a5",
+      "sku": "1002-01",
+      "attributes": {
+        "size": "Standard"
+      },
+      "selling_price": "249.00",
+      "original_price": "349.00",
+      "is_active": true
+    },
+    {
+      "id": "6c984640-0bde-45f4-a15d-ac0ab8bc0f22",
+      "product_id": "a6df8a91-93b8-4013-8a76-1f8f778c8d24",
+      "sku": "1004-01",
+      "attributes": {
+        "size": "Standard"
+      },
+      "selling_price": "175.00",
+      "original_price": "250.00",
+      "is_active": true
+    },
+    {
+      "id": "dd7de4e5-f3d2-4f3a-bb64-3edfa56d0e91",
+      "product_id": "b4b1c38e-c247-4cce-b647-b0634c4e8d88",
+      "sku": "1006-01",
+      "attributes": {
+        "size": "Standard"
+      },
+      "selling_price": "175.00",
+      "original_price": "249.00",
+      "is_active": true
+    },
+    {
+      "id": "36cf3378-921a-4e07-8cac-c3a85db6ce71",
+      "product_id": "cd8fd518-e4af-4c8a-a218-33821d37238c",
+      "sku": "1003-01",
+      "attributes": {
+        "size": "Standard"
+      },
+      "selling_price": "249.00",
+      "original_price": "349.00",
+      "is_active": true
+    },
+    {
+      "id": "4c922eb5-8768-4330-adb0-c795b8de490b",
+      "product_id": "d14cc99e-1f1e-4ac9-82d3-c65285f75300",
+      "sku": "115-01",
+      "attributes": {
+        "size": "M, L, XL"
+      },
+      "selling_price": "999.00",
+      "original_price": "699.00",
+      "is_active": true
+    },
+    {
+      "id": "6877a51a-6e6c-4715-9b4e-b54904041f5c",
+      "product_id": "d56a9c1e-d574-44f1-bb09-f52cd595aeea",
+      "sku": "1001-01",
+      "attributes": {
+        "size": "Standard"
+      },
+      "selling_price": "175.00",
+      "original_price": "250.00",
+      "is_active": true
+    },
+    {
+      "id": "83d6662c-af75-427b-92d3-e7cb4c063c24",
+      "product_id": "d6ee8f5a-af7c-4909-92f6-7319b576f528",
+      "sku": "001-01",
+      "attributes": {
+        "size": "M , L , XL"
+      },
+      "selling_price": "1200.00",
+      "original_price": "999.00",
+      "is_active": true
+    },
+    {
+      "id": "06659729-46e4-4de3-96a0-c90cf76f323a",
+      "product_id": "dd880dec-228d-42bd-a8c1-d9c5ca434612",
+      "sku": "120-01",
+      "attributes": {
+        "size": "M, L, XL"
+      },
+      "selling_price": "1300.00",
+      "original_price": "1700.00",
+      "is_active": true
+    },
+    {
+      "id": "1c62e7c1-f667-4282-9a4f-281b7e1353a1",
+      "product_id": "e756da9b-b627-4311-8c75-2acd0b31e0ae",
+      "sku": "118-01",
+      "attributes": {
+        "size": "M, L, XL"
+      },
+      "selling_price": "899.00",
+      "original_price": "1099.00",
+      "is_active": true
+    },
+    {
+      "id": "7650d27d-5b70-4ea9-a4e2-dfe860ff6500",
+      "product_id": "ed3c05ec-7d0e-4b85-ae38-c18c5629900a",
+      "sku": "221-01",
+      "attributes": {
+        "size": "M, L, XL"
+      },
+      "selling_price": "1200.00",
+      "original_price": "1700.00",
+      "is_active": true
+    },
+    {
+      "id": "e7f8962d-3d37-4673-a9bf-4978cd448efa",
+      "product_id": "fdee691f-5a00-45ef-81d6-a43a84f189e4",
+      "sku": "124-01",
+      "attributes": {
+        "size": "Standard"
+      },
+      "selling_price": "799.00",
+      "original_price": "999.00",
+      "is_active": true
+    }
+  ],
+  "inventory": [
+    {
+      "id": "b7300240-2291-48ec-b6e6-25b066b9d59e",
+      "variant_id": "06659729-46e4-4de3-96a0-c90cf76f323a",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "2d95750c-b4a2-4f57-8012-c8fb4a5a049d",
+      "variant_id": "06dcef0b-6d82-4c0d-91ad-cfa7266e00ec",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "858d9184-2963-4063-abb2-c0372b8beb27",
+      "variant_id": "1c62e7c1-f667-4282-9a4f-281b7e1353a1",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "d0c47bf2-89c2-4024-a7e8-5ed51026827c",
+      "variant_id": "1f8c4d95-90e6-4fd9-9154-d6ae2cac3cc2",
+      "current_stock": 3,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "f26f40bf-49e8-4a04-860f-5b283cfa1419",
+      "variant_id": "36cf3378-921a-4e07-8cac-c3a85db6ce71",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "9278e1ba-2dfc-4e27-a17e-1d5ab155de51",
+      "variant_id": "4c922eb5-8768-4330-adb0-c795b8de490b",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "50c6ab1d-62ba-43ee-ba3e-b5a157abe0a8",
+      "variant_id": "4de0db6c-a679-4653-b165-4ba7c827cbe6",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "a45946b5-5b0d-475c-80f4-dbe3ee9544f5",
+      "variant_id": "543b11df-7969-4c0b-875e-dbe9ab3b59af",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "5ef702a5-5424-4595-955f-918f7157a0ce",
+      "variant_id": "6877a51a-6e6c-4715-9b4e-b54904041f5c",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "460f912e-5847-4c38-9729-7c68392936ce",
+      "variant_id": "6c984640-0bde-45f4-a15d-ac0ab8bc0f22",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "96103331-a1d0-43ee-bfce-f747f6b70656",
+      "variant_id": "6e7e1b4f-7e6f-465e-80ca-cfc4c0d786bb",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "aba4ba20-39c2-45c4-a97c-ae2314229887",
+      "variant_id": "7650d27d-5b70-4ea9-a4e2-dfe860ff6500",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "330fdd96-c11e-45f1-89a2-c351fa003fcb",
+      "variant_id": "83d6662c-af75-427b-92d3-e7cb4c063c24",
+      "current_stock": 1,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "482626cc-09a9-48cd-b1a2-3e27ad164131",
+      "variant_id": "86a11ec6-4416-41cb-a11a-c98249a7480e",
+      "current_stock": 5,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "a91dd84e-a7db-4468-a3ed-40e767a03260",
+      "variant_id": "8da57544-e17f-404f-97d0-d7b72846b236",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "929c6bc2-ebe8-4cad-ae95-12d267044caf",
+      "variant_id": "bb5401d9-a7ac-429b-ab91-d57e70e8df17",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "dd156195-f2dc-4722-9e91-7228b190d9af",
+      "variant_id": "c271a62b-877d-4185-bad8-ce1f854eebf5",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "62e55752-e6de-438b-9cde-b30d379f8a0f",
+      "variant_id": "c6a4c07c-17ee-4b83-907b-1664445489ad",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "653de7ea-6bcd-4530-81d5-40dfd213eb3f",
+      "variant_id": "dd7de4e5-f3d2-4f3a-bb64-3edfa56d0e91",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    },
+    {
+      "id": "c65c8603-5933-4fa6-8697-4e65b78bf5c4",
+      "variant_id": "e7f8962d-3d37-4673-a9bf-4978cd448efa",
+      "current_stock": 10,
+      "reserved_stock": 0,
+      "low_stock_threshold": 3
+    }
+  ],
+  "product_images": [
+    {
+      "id": "7e59bfde-650d-4f29-853b-1c3ba7401b85",
+      "product_id": "137fb6fe-7c5a-4cb5-af7a-582443a96331",
+      "variant_id": null,
+      "image_url": "/uploads/01f43480c193422181b66ecce35fb2f0.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.34 AM (1)",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "d42c7219-84df-4df6-a520-0af9948ebd03",
+      "product_id": "1a2017b3-fc65-4598-9320-91609c658b05",
+      "variant_id": null,
+      "image_url": "/uploads/21460e679dd54bd296df5a4c74b6fdab.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.36 AM",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "43fed1bd-974b-4f9e-b671-91993b7e017c",
+      "product_id": "1fd898ec-15f5-41bd-a0af-26c852e06ce7",
+      "variant_id": null,
+      "image_url": "/uploads/818170c5c8ff4667bb7e157c0dafc143.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.36 AM (1)",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "4227060c-b4e0-4cd6-ac38-687c72ff9b06",
+      "product_id": "205762b5-9464-4bc5-863b-27f4d16d4ece",
+      "variant_id": null,
+      "image_url": "/uploads/9b9b4de1d7924c12b69e623b2312ebda.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.35 AM (2)",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "850b1db2-cd08-46d2-8dcc-d9cad5672a1b",
+      "product_id": "2c0e9b15-d1c5-4068-8040-919c387478e6",
+      "variant_id": null,
+      "image_url": "/uploads/6d6a51606b944660b930e27b46f86ef4.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.35 AM (1)",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "eae1af87-df57-4056-9059-b9360738bb1a",
+      "product_id": "41bc5316-17f4-41ca-8220-97f5a83e1909",
+      "variant_id": null,
+      "image_url": "/uploads/9a821cba943b423998d471b7fc7ae350.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.34 AM (3)",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "592dbb31-0308-4206-9ecf-adc72f5c0d80",
+      "product_id": "5d84edec-5030-43e1-954b-ec4558004ef8",
+      "variant_id": null,
+      "image_url": "/uploads/9f03d30f18e944138a6d62c208366a50.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.37 AM (1)",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "108a08d0-dd2e-45cb-b5d0-821547dbdf54",
+      "product_id": "7ec7b2b8-b623-413f-84ea-94478bafb4cc",
+      "variant_id": null,
+      "image_url": "/uploads/aaed974d7c8a472ead1de428774bf2c0.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.33 AM",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "794618f1-b591-41fa-8af5-87ee21216ed2",
+      "product_id": "95a1c39e-8c27-4aba-9210-a397cb595f46",
+      "variant_id": null,
+      "image_url": "/uploads/4320d402536f4af69fe8e2e36789ef04.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.34 AM (2)",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "5af7828e-e0bd-4a40-99c9-34b894589fac",
+      "product_id": "a18e4f82-aa06-4ca3-89e9-3e5e6f8908a5",
+      "variant_id": null,
+      "image_url": "/uploads/867a12b4f3574730b531069affa87e99.png",
+      "alt_text": "file_00000000e9d082088b47eceb364d9869",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "b1e19d12-c05e-4972-88d4-957cec087125",
+      "product_id": "a6df8a91-93b8-4013-8a76-1f8f778c8d24",
+      "variant_id": null,
+      "image_url": "/uploads/cdd04873e74841b2983b9932d0ebc24a.png",
+      "alt_text": "file_0000000002bc8208be3219e4d0e42c71",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "373e9909-744b-4518-b50f-2b0648ea6ae2",
+      "product_id": "b4b1c38e-c247-4cce-b647-b0634c4e8d88",
+      "variant_id": null,
+      "image_url": "/uploads/78437239e2454be68fdb4bb32a041cb9.png",
+      "alt_text": "Screenshot_20261029-162029_ChatGPT",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "aade1d18-2787-40bb-ae8d-c95a804f8b73",
+      "product_id": "b4b1c38e-c247-4cce-b647-b0634c4e8d88",
+      "variant_id": null,
+      "image_url": "/uploads/ddec48f6c53848129679ff7aa403d039.png",
+      "alt_text": "file_0000000002bc8208be3219e4d0e42c71",
+      "display_order": 1,
+      "is_main": false
+    },
+    {
+      "id": "7aa4262f-8cb3-463b-8660-3ebf35c6ac74",
+      "product_id": "cd8fd518-e4af-4c8a-a218-33821d37238c",
+      "variant_id": null,
+      "image_url": "/uploads/4d082991a03a4651808a1476c261551d.png",
+      "alt_text": "file_0000000014548208ae5b794df89a59cd",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "6b2279ea-9443-401c-b99d-4405e9b42400",
+      "product_id": "cd8fd518-e4af-4c8a-a218-33821d37238c",
+      "variant_id": null,
+      "image_url": "/uploads/fe75901d2f8e4022a88d9af519f8c826.png",
+      "alt_text": "file_00000000e9d082088b47eceb364d9869",
+      "display_order": 1,
+      "is_main": false
+    },
+    {
+      "id": "b590f29c-495f-4350-bc12-d31f991c93ac",
+      "product_id": "d14cc99e-1f1e-4ac9-82d3-c65285f75300",
+      "variant_id": null,
+      "image_url": "/uploads/7294406f8dd14f18aff95b70993c2cfd.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.34 AM",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "37f48b41-76fc-4e59-8a85-de7c5e445799",
+      "product_id": "d56a9c1e-d574-44f1-bb09-f52cd595aeea",
+      "variant_id": null,
+      "image_url": "/uploads/19d07277ae994e67bf18cf1615c19368.jpg",
+      "alt_text": "IMG-20260923-WA2265",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "0fd46a72-4fcb-4aca-8262-3abe188dd0dc",
+      "product_id": "d6ee8f5a-af7c-4909-92f6-7319b576f528",
+      "variant_id": null,
+      "image_url": "/uploads/fbd337073391473cbd9e1c0429632a37.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.33 AM (1)",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "20ae8d98-0fdf-4e57-9934-d51bccc51b05",
+      "product_id": "dd880dec-228d-42bd-a8c1-d9c5ca434612",
+      "variant_id": null,
+      "image_url": "/uploads/7a2637157d6f42b3a072a387eb2e1945.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.36 AM (2)",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "d77c2194-ad7d-4fdd-b4fc-7cc9ead20210",
+      "product_id": "e756da9b-b627-4311-8c75-2acd0b31e0ae",
+      "variant_id": null,
+      "image_url": "/uploads/b7dc06812df846948e6cd08ce43c7f99.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.35 AM",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "8c23eba6-354e-4ff4-af08-1eda62ca4e98",
+      "product_id": "ed3c05ec-7d0e-4b85-ae38-c18c5629900a",
+      "variant_id": null,
+      "image_url": "/uploads/0f1d4e785cfc4b6e8454a138ccee4dcf.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.36 AM (3)",
+      "display_order": 0,
+      "is_main": true
+    },
+    {
+      "id": "2e66c1c1-0a11-466a-81c9-cb1b86ac6fac",
+      "product_id": "fdee691f-5a00-45ef-81d6-a43a84f189e4",
+      "variant_id": null,
+      "image_url": "/uploads/ee8c73265b594d10b1327f37a153b45a.jpeg",
+      "alt_text": "WhatsApp Image 2026-10-29 at 12.13.37 AM",
+      "display_order": 0,
+      "is_main": true
+    }
+  ],
+  "banners": [
+    {
+      "id": "76b21575-0ed4-4c34-95a6-06d571b1c7b1",
+      "title": "JOURNEY WITH STYLE",
+      "image_url": "/uploads/seed_hero_heritage_silk.jpg",
+      "destination_url": "/shop?category=sarees",
+      "button_text": "Explore Collection",
+      "display_order": 0,
+      "is_active": true
+    }
+  ]
+}

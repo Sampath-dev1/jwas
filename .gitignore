@@ -25,6 +25,7 @@ frontend/yarn-error.log*
 
 # Database & Uploads
 backend/uploads/
+backend/backups/
 *.sqlite3
 *.db
 

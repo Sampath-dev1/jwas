@@ -4,12 +4,14 @@ import urllib.request
 from decimal import Decimal
 import uuid
 
+from app.core.config import settings
 from app.core.database import SessionLocal
 from app.models import Category, Product, ProductImage, ProductVariant, Inventory
+from app.utils.storage_backup import persist_file_to_uploaded_assets
 
 RENDER_API = "https://jwas.onrender.com/api"
 RENDER_BASE = "https://jwas.onrender.com"
-UPLOADS_DIR = os.path.join(os.path.dirname(__file__), "uploads")
+UPLOADS_DIR = settings.UPLOAD_DIR
 os.makedirs(UPLOADS_DIR, exist_ok=True)
 
 def fetch_json(url):
@@ -17,22 +19,25 @@ def fetch_json(url):
     with urllib.request.urlopen(req, timeout=30) as res:
         return json.loads(res.read().decode('utf-8'))
 
-def download_image(rel_url):
+def download_image(rel_url, db=None):
     if not rel_url or not rel_url.startswith('/uploads/'):
         return
     filename = os.path.basename(rel_url)
     local_path = os.path.join(UPLOADS_DIR, filename)
-    if os.path.exists(local_path) and os.path.getsize(local_path) > 0:
-        return
-    full_url = f"{RENDER_BASE}{rel_url}"
-    try:
-        req = urllib.request.Request(full_url, headers={'User-Agent': 'Mozilla/5.0'})
-        with urllib.request.urlopen(req, timeout=30) as res:
-            with open(local_path, 'wb') as f:
-                f.write(res.read())
-        print(f"Downloaded: {filename}")
-    except Exception as e:
-        print(f"Failed to download {full_url}: {e}")
+    if not (os.path.exists(local_path) and os.path.getsize(local_path) > 0):
+        full_url = f"{RENDER_BASE}{rel_url}"
+        try:
+            req = urllib.request.Request(full_url, headers={'User-Agent': 'Mozilla/5.0'})
+            with urllib.request.urlopen(req, timeout=30) as res:
+                with open(local_path, 'wb') as f:
+                    f.write(res.read())
+            print(f"Downloaded: {filename}")
+        except Exception as e:
+            print(f"Failed to download {full_url}: {e}")
+            return
+
+    if db is not None:
+        persist_file_to_uploaded_assets(db, local_path, filename=filename)
 
 def sync():
     db = SessionLocal()
@@ -67,7 +72,7 @@ def sync():
                 existing.is_published = cat_d.get('is_published', True)
             
             if cat_d.get('image_url'):
-                download_image(cat_d['image_url'])
+                download_image(cat_d['image_url'], db=db)
 
         db.commit()
 
@@ -104,7 +109,7 @@ def sync():
 
             # Sync images
             for img_d in prod_d.get('images', []):
-                download_image(img_d.get('image_url'))
+                download_image(img_d.get('image_url'), db=db)
                 img_id = img_d['id']
                 existing_img = db.query(ProductImage).filter(ProductImage.id == img_id).first()
                 if not existing_img:
