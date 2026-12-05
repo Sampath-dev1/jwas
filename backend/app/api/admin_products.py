@@ -1,4 +1,4 @@
-from fastapi import APIRouter, Depends, HTTPException, Query, status
+from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, Query, status
 from sqlalchemy.orm import Session
 from typing import List, Optional
 import re
@@ -10,6 +10,7 @@ from app.schemas.schemas import ProductCreate, ProductUpdate, ProductOut, Produc
 from app.permissions.deps import require_permission
 from app.utils.audit import log_audit_event
 from app.api.products import serialize_product
+from app.services.backup_service import trigger_product_backup
 
 router = APIRouter(prefix="/admin/products", tags=["Admin Products"])
 
@@ -50,6 +51,7 @@ def list_admin_products(
 @router.post("", response_model=ProductOut)
 def create_product(
     prod_in: ProductCreate,
+    background_tasks: BackgroundTasks,
     user = Depends(require_permission("products.create")),
     db: Session = Depends(get_db)
 ):
@@ -149,12 +151,14 @@ def create_product(
     db.commit()
     db.refresh(product)
     log_audit_event(db, "CREATE", "Product", product.id, user.id, {"sku": product.sku, "name": product.name})
+    trigger_product_backup(db, background_tasks)
     return serialize_product(product)
 
 @router.put("/{product_id}", response_model=ProductOut)
 def update_product(
     product_id: str,
     prod_in: ProductUpdate,
+    background_tasks: BackgroundTasks,
     user = Depends(require_permission("products.update")),
     db: Session = Depends(get_db)
 ):
@@ -183,11 +187,13 @@ def update_product(
     db.commit()
     db.refresh(product)
     log_audit_event(db, "UPDATE", "Product", product.id, user.id, update_data)
+    trigger_product_backup(db, background_tasks)
     return serialize_product(product)
 
 @router.post("/{product_id}/archive")
 def archive_product(
     product_id: str,
+    background_tasks: BackgroundTasks,
     user = Depends(require_permission("products.archive")),
     db: Session = Depends(get_db)
 ):
@@ -198,11 +204,13 @@ def archive_product(
     product.status = "archived"
     db.commit()
     log_audit_event(db, "ARCHIVE", "Product", product.id, user.id, {"status": "archived"})
+    trigger_product_backup(db, background_tasks)
     return {"message": "Product archived successfully."}
 
 @router.delete("/{product_id}")
 def delete_product(
     product_id: str,
+    background_tasks: BackgroundTasks,
     user = Depends(require_permission("products.update")),
     db: Session = Depends(get_db)
 ):
@@ -227,5 +235,6 @@ def delete_product(
     db.delete(product)
     db.commit()
     log_audit_event(db, "DELETE", "Product", product_id, user.id, {"name": prod_name, "sku": prod_sku})
+    trigger_product_backup(db, background_tasks)
     return {"message": "Product removed completely from catalogue.", "deleted": True}
 

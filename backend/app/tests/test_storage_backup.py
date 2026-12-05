@@ -144,3 +144,121 @@ def test_catalog_snapshot_export_and_restore(tmp_path):
     finally:
         src_db.close()
         dst_db.close()
+
+
+def test_auto_backup_on_product_with_full_details_and_nullable_variant_price(tmp_path, monkeypatch):
+    import json
+    from fastapi import BackgroundTasks
+    from sqlalchemy import create_engine
+    from sqlalchemy.orm import sessionmaker
+    from app.core.database import Base
+    from app.models.models import Category, Inventory, Product, ProductImage, ProductVariant
+    from app.services import backup_service
+
+    engine = create_engine("sqlite:///:memory:", connect_args={"check_same_thread": False})
+    Base.metadata.create_all(bind=engine)
+    Session = sessionmaker(bind=engine)
+    db = Session()
+
+    uploads_dir = tmp_path / "uploads"
+    uploads_dir.mkdir()
+    (uploads_dir / "silk.jpg").write_bytes(b"silk-image-bytes")
+    data_dir = tmp_path / "data"
+
+    monkeypatch.setattr(backup_service.settings, "UPLOAD_DIR", str(uploads_dir))
+    monkeypatch.setattr(backup_service, "DEFAULT_DATA_DIR", str(data_dir))
+
+    try:
+        cat = Category(id="cat-1", name="Sarees", slug="sarees")
+        prod = Product(
+            id="prod-full-1",
+            name="Banarasi Silk Saree",
+            slug="banarasi-silk-saree",
+            sku="BAN-SILK-001",
+            description="Handwoven pure mulberry silk.",
+            specifications={"fabric": "Silk", "weave": "Banarasi", "length": "6.3m"},
+            selling_price=Decimal("4999.00"),
+            original_price=Decimal("5999.00"),
+            status="published",
+            is_featured=True,
+            is_new_arrival=True,
+            is_best_seller=False,
+            seo_title="Buy Banarasi Silk Saree",
+            seo_description="Authentic Banarasi saree.",
+            category_id="cat-1",
+        )
+        var = ProductVariant(
+            id="var-null-price",
+            product_id="prod-full-1",
+            sku="BAN-SILK-001-STD",
+            attributes={"color": "Emerald"},
+            selling_price=None,
+            original_price=None,
+            is_active=True,
+        )
+        inv = Inventory(id="inv-full-1", variant_id="var-null-price", current_stock=12, reserved_stock=1)
+        img = ProductImage(
+            id="img-full-1",
+            product_id="prod-full-1",
+            image_url="/uploads/silk.jpg",
+            alt_text="Banarasi Silk Saree",
+            display_order=0,
+            is_main=True,
+        )
+        db.add_all([cat, prod, var, inv, img])
+        db.commit()
+
+        bg = BackgroundTasks()
+        summary = backup_service.trigger_product_backup(db, bg)
+        assert summary is not None
+        assert summary["products"] == 1
+        assert summary["variants"] == 1
+        assert summary["inventory"] == 1
+        assert summary["product_images"] == 1
+        assert summary["copied_files"] == 1
+        assert len(bg.tasks) == 1
+
+        snapshot_file = data_dir / "catalog_snapshot.json"
+        assert snapshot_file.is_file()
+        snapshot = json.loads(snapshot_file.read_text(encoding="utf-8"))
+        saved_prod = snapshot["products"][0]
+        assert saved_prod["name"] == "Banarasi Silk Saree"
+        assert saved_prod["specifications"] == {"fabric": "Silk", "weave": "Banarasi", "length": "6.3m"}
+        assert saved_prod["seo_title"] == "Buy Banarasi Silk Saree"
+        assert snapshot["product_variants"][0]["selling_price"] is None
+        assert snapshot["inventory"][0]["current_stock"] == 12
+        assert (data_dir / "uploads" / "silk.jpg").read_bytes() == b"silk-image-bytes"
+
+        # Verify restore also succeeds without error when variant selling_price is None
+        dst_engine = create_engine("sqlite:///:memory:", connect_args={"check_same_thread": False})
+        Base.metadata.create_all(bind=dst_engine)
+        dst_db = sessionmaker(bind=dst_engine)()
+        try:
+            dst_uploads = tmp_path / "dst_uploads"
+            res = restore_catalog(dst_db, str(dst_uploads), data_dir=str(data_dir))
+            assert res["products"] == 1
+            restored_var = dst_db.query(ProductVariant).first()
+            assert restored_var.selling_price is None
+            restored_prod = dst_db.query(Product).first()
+            assert restored_prod.name == "Banarasi Silk Saree"
+            assert restored_prod.selling_price == Decimal("4999.00")
+            assert restored_prod.original_price == Decimal("5999.00")
+            assert restored_prod.specifications == {"fabric": "Silk", "weave": "Banarasi", "length": "6.3m"}
+            assert restored_prod.created_at is not None
+
+            # Mutate the restored DB and re-restore to verify upsert fixes all mismatches
+            restored_prod.name = "Corrupted Name"
+            restored_prod.selling_price = Decimal("1.00")
+            dst_db.query(Inventory).first().current_stock = 999
+            dst_db.commit()
+
+            restore_catalog(dst_db, str(dst_uploads), data_dir=str(data_dir))
+            dst_db.expire_all()
+            fixed_prod = dst_db.query(Product).first()
+            assert fixed_prod.name == "Banarasi Silk Saree"
+            assert fixed_prod.selling_price == Decimal("4999.00")
+            assert dst_db.query(Inventory).first().current_stock == 12
+        finally:
+            dst_db.close()
+    finally:
+        db.close()

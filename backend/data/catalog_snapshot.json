@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-01T14:07:02.182044+00:00",
+  "exported_at": "2026-12-05T15:42:28.512746+00:00",
   "categories": [
     {
       "id": "29bfb2f7-46e2-4ce9-8126-d1ade07be114",
@@ -13,7 +13,9 @@
       "is_home_visible": false,
       "display_order": 0,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:17:58.076961+05:30",
+      "updated_at": "2026-10-29T19:49:09.814511+05:30"
     },
     {
       "id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
@@ -27,7 +29,9 @@
       "is_home_visible": false,
       "display_order": 0,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:17:58.077960+05:30",
+      "updated_at": "2026-10-29T19:49:09.814511+05:30"
     }
   ],
   "products": [
@@ -47,7 +51,9 @@
       "category_id": "29bfb2f7-46e2-4ce9-8126-d1ade07be114",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:17:59.170289+05:30",
+      "updated_at": "2026-10-29T19:17:59.170289+05:30"
     },
     {
       "id": "a6df8a91-93b8-4013-8a76-1f8f778c8d24",
@@ -65,7 +71,9 @@
       "category_id": "29bfb2f7-46e2-4ce9-8126-d1ade07be114",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:04.954243+05:30",
+      "updated_at": "2026-10-29T19:18:04.954243+05:30"
     },
     {
       "id": "cd8fd518-e4af-4c8a-a218-33821d37238c",
@@ -83,7 +91,9 @@
       "category_id": "29bfb2f7-46e2-4ce9-8126-d1ade07be114",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:07.212619+05:30",
+      "updated_at": "2026-10-29T19:18:07.212619+05:30"
     },
     {
       "id": "a18e4f82-aa06-4ca3-89e9-3e5e6f8908a5",
@@ -101,7 +111,9 @@
       "category_id": "29bfb2f7-46e2-4ce9-8126-d1ade07be114",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:11.999349+05:30",
+      "updated_at": "2026-10-29T19:18:11.999349+05:30"
     },
     {
       "id": "d56a9c1e-d574-44f1-bb09-f52cd595aeea",
@@ -119,7 +131,9 @@
       "category_id": "29bfb2f7-46e2-4ce9-8126-d1ade07be114",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:14.354489+05:30",
+      "updated_at": "2026-10-29T19:18:14.354489+05:30"
     },
     {
       "id": "fdee691f-5a00-45ef-81d6-a43a84f189e4",
@@ -137,7 +151,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:15.110218+05:30",
+      "updated_at": "2026-10-29T19:18:15.110218+05:30"
     },
     {
       "id": "5d84edec-5030-43e1-954b-ec4558004ef8",
@@ -155,7 +171,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:15.592081+05:30",
+      "updated_at": "2026-10-29T19:18:15.592081+05:30"
     },
     {
       "id": "1a2017b3-fc65-4598-9320-91609c658b05",
@@ -173,7 +191,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:17.456850+05:30",
+      "updated_at": "2026-10-29T19:18:17.456850+05:30"
     },
     {
       "id": "ed3c05ec-7d0e-4b85-ae38-c18c5629900a",
@@ -191,7 +211,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:19.105108+05:30",
+      "updated_at": "2026-10-29T19:18:19.105108+05:30"
     },
     {
       "id": "dd880dec-228d-42bd-a8c1-d9c5ca434612",
@@ -209,7 +231,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:19.712046+05:30",
+      "updated_at": "2026-10-29T19:18:19.712046+05:30"
     },
     {
       "id": "1fd898ec-15f5-41bd-a0af-26c852e06ce7",
@@ -227,7 +251,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:21.574210+05:30",
+      "updated_at": "2026-10-29T19:18:21.574210+05:30"
     },
     {
       "id": "e756da9b-b627-4311-8c75-2acd0b31e0ae",
@@ -245,7 +271,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:23.528785+05:30",
+      "updated_at": "2026-10-29T19:18:23.528785+05:30"
     },
     {
       "id": "205762b5-9464-4bc5-863b-27f4d16d4ece",
@@ -263,7 +291,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:24.619287+05:30",
+      "updated_at": "2026-10-29T19:18:24.619287+05:30"
     },
     {
       "id": "2c0e9b15-d1c5-4068-8040-919c387478e6",
@@ -281,7 +311,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:25.725232+05:30",
+      "updated_at": "2026-10-29T19:18:25.725232+05:30"
     },
     {
       "id": "d14cc99e-1f1e-4ac9-82d3-c65285f75300",
@@ -299,7 +331,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:26.828361+05:30",
+      "updated_at": "2026-10-29T19:18:26.828361+05:30"
     },
     {
       "id": "41bc5316-17f4-41ca-8220-97f5a83e1909",
@@ -317,7 +351,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:27.931922+05:30",
+      "updated_at": "2026-10-29T19:18:27.931922+05:30"
     },
     {
       "id": "95a1c39e-8c27-4aba-9210-a397cb595f46",
@@ -335,7 +371,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:29.027629+05:30",
+      "updated_at": "2026-10-29T19:18:29.027629+05:30"
     },
     {
       "id": "7ec7b2b8-b623-413f-84ea-94478bafb4cc",
@@ -353,7 +391,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:30.107390+05:30",
+      "updated_at": "2026-10-29T19:18:30.107390+05:30"
     },
     {
       "id": "137fb6fe-7c5a-4cb5-af7a-582443a96331",
@@ -371,7 +411,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:30.677140+05:30",
+      "updated_at": "2026-10-29T19:18:30.677140+05:30"
     },
     {
       "id": "d6ee8f5a-af7c-4909-92f6-7319b576f528",
@@ -389,7 +431,9 @@
       "category_id": "c12f63f7-8456-4cc2-b79d-ceb766fcbfac",
       "subcategory_id": null,
       "seo_title": null,
-      "seo_description": null
+      "seo_description": null,
+      "created_at": "2026-10-29T19:18:31.764352+05:30",
+      "updated_at": "2026-10-29T19:18:31.764352+05:30"
     }
   ],
   "product_variants": [
@@ -402,7 +446,8 @@
       },
       "selling_price": "1500.00",
       "original_price": "1200.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:31.762351+05:30"
     },
     {
       "id": "c271a62b-877d-4185-bad8-ce1f854eebf5",
@@ -413,7 +458,8 @@
       },
       "selling_price": "699.00",
       "original_price": "999.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:19.102597+05:30"
     },
     {
       "id": "4de0db6c-a679-4653-b165-4ba7c827cbe6",
@@ -424,7 +470,8 @@
       },
       "selling_price": "1300.00",
       "original_price": "1700.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:23.525359+05:30"
     },
     {
       "id": "543b11df-7969-4c0b-875e-dbe9ab3b59af",
@@ -435,7 +482,8 @@
       },
       "selling_price": "1200.00",
       "original_price": "1500.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:25.723235+05:30"
     },
     {
       "id": "8da57544-e17f-404f-97d0-d7b72846b236",
@@ -446,7 +494,8 @@
       },
       "selling_price": "1100.00",
       "original_price": "999.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:26.826113+05:30"
     },
     {
       "id": "06dcef0b-6d82-4c0d-91ad-cfa7266e00ec",
@@ -457,7 +506,8 @@
       },
       "selling_price": "1200.00",
       "original_price": "999.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:29.026122+05:30"
     },
     {
       "id": "c6a4c07c-17ee-4b83-907b-1664445489ad",
@@ -468,7 +518,8 @@
       },
       "selling_price": "999.00",
       "original_price": "1200.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:17.455814+05:30"
     },
     {
       "id": "86a11ec6-4416-41cb-a11a-c98249a7480e",
@@ -479,7 +530,8 @@
       },
       "selling_price": "999.00",
       "original_price": "699.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:30.675058+05:30"
     },
     {
       "id": "6e7e1b4f-7e6f-465e-80ca-cfc4c0d786bb",
@@ -490,7 +542,8 @@
       },
       "selling_price": "1300.00",
       "original_price": "999.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:30.103383+05:30"
     },
     {
       "id": "bb5401d9-a7ac-429b-ab91-d57e70e8df17",
@@ -501,7 +554,8 @@
       },
       "selling_price": "249.00",
       "original_price": "349.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:14.352490+05:30"
     },
     {
       "id": "6c984640-0bde-45f4-a15d-ac0ab8bc0f22",
@@ -512,7 +566,8 @@
       },
       "selling_price": "175.00",
       "original_price": "250.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:07.211617+05:30"
     },
     {
       "id": "dd7de4e5-f3d2-4f3a-bb64-3edfa56d0e91",
@@ -523,7 +578,8 @@
       },
       "selling_price": "175.00",
       "original_price": "249.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:04.945590+05:30"
     },
     {
       "id": "36cf3378-921a-4e07-8cac-c3a85db6ce71",
@@ -534,7 +590,8 @@
       },
       "selling_price": "249.00",
       "original_price": "349.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:11.996811+05:30"
     },
     {
       "id": "4c922eb5-8768-4330-adb0-c795b8de490b",
@@ -545,7 +602,8 @@
       },
       "selling_price": "999.00",
       "original_price": "699.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:27.929411+05:30"
     },
     {
       "id": "6877a51a-6e6c-4715-9b4e-b54904041f5c",
@@ -556,7 +614,8 @@
       },
       "selling_price": "175.00",
       "original_price": "250.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:15.108157+05:30"
     },
     {
       "id": "83d6662c-af75-427b-92d3-e7cb4c063c24",
@@ -567,7 +626,8 @@
       },
       "selling_price": "1200.00",
       "original_price": "999.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:32.381608+05:30"
     },
     {
       "id": "06659729-46e4-4de3-96a0-c90cf76f323a",
@@ -578,7 +638,8 @@
       },
       "selling_price": "1300.00",
       "original_price": "1700.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:21.571711+05:30"
     },
     {
       "id": "1c62e7c1-f667-4282-9a4f-281b7e1353a1",
@@ -589,7 +650,8 @@
       },
       "selling_price": "899.00",
       "original_price": "1099.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:24.617778+05:30"
     },
     {
       "id": "7650d27d-5b70-4ea9-a4e2-dfe860ff6500",
@@ -600,7 +662,8 @@
       },
       "selling_price": "1200.00",
       "original_price": "1700.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:19.710039+05:30"
     },
     {
       "id": "e7f8962d-3d37-4673-a9bf-4978cd448efa",
@@ -611,7 +674,8 @@
       },
       "selling_price": "799.00",
       "original_price": "999.00",
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T19:18:15.590065+05:30"
     }
   ],
   "inventory": [
@@ -620,140 +684,160 @@
       "variant_id": "06659729-46e4-4de3-96a0-c90cf76f323a",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:21.574210+05:30"
     },
     {
       "id": "2d95750c-b4a2-4f57-8012-c8fb4a5a049d",
       "variant_id": "06dcef0b-6d82-4c0d-91ad-cfa7266e00ec",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:29.027629+05:30"
     },
     {
       "id": "858d9184-2963-4063-abb2-c0372b8beb27",
       "variant_id": "1c62e7c1-f667-4282-9a4f-281b7e1353a1",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:24.619287+05:30"
     },
     {
       "id": "d0c47bf2-89c2-4024-a7e8-5ed51026827c",
       "variant_id": "1f8c4d95-90e6-4fd9-9154-d6ae2cac3cc2",
       "current_stock": 3,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:31.763350+05:30"
     },
     {
       "id": "f26f40bf-49e8-4a04-860f-5b283cfa1419",
       "variant_id": "36cf3378-921a-4e07-8cac-c3a85db6ce71",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:11.998321+05:30"
     },
     {
       "id": "9278e1ba-2dfc-4e27-a17e-1d5ab155de51",
       "variant_id": "4c922eb5-8768-4330-adb0-c795b8de490b",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:27.930917+05:30"
     },
     {
       "id": "50c6ab1d-62ba-43ee-ba3e-b5a157abe0a8",
       "variant_id": "4de0db6c-a679-4653-b165-4ba7c827cbe6",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:23.528233+05:30"
     },
     {
       "id": "a45946b5-5b0d-475c-80f4-dbe3ee9544f5",
       "variant_id": "543b11df-7969-4c0b-875e-dbe9ab3b59af",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:25.725232+05:30"
     },
     {
       "id": "5ef702a5-5424-4595-955f-918f7157a0ce",
       "variant_id": "6877a51a-6e6c-4715-9b4e-b54904041f5c",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:15.109214+05:30"
     },
     {
       "id": "460f912e-5847-4c38-9729-7c68392936ce",
       "variant_id": "6c984640-0bde-45f4-a15d-ac0ab8bc0f22",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:07.212619+05:30"
     },
     {
       "id": "96103331-a1d0-43ee-bfce-f747f6b70656",
       "variant_id": "6e7e1b4f-7e6f-465e-80ca-cfc4c0d786bb",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:30.106391+05:30"
     },
     {
       "id": "aba4ba20-39c2-45c4-a97c-ae2314229887",
       "variant_id": "7650d27d-5b70-4ea9-a4e2-dfe860ff6500",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:19.711045+05:30"
     },
     {
       "id": "330fdd96-c11e-45f1-89a2-c351fa003fcb",
       "variant_id": "83d6662c-af75-427b-92d3-e7cb4c063c24",
       "current_stock": 1,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-11-03T13:28:25.312620+05:30"
     },
     {
       "id": "482626cc-09a9-48cd-b1a2-3e27ad164131",
       "variant_id": "86a11ec6-4416-41cb-a11a-c98249a7480e",
       "current_stock": 5,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:30.677140+05:30"
     },
     {
       "id": "a91dd84e-a7db-4468-a3ed-40e767a03260",
       "variant_id": "8da57544-e17f-404f-97d0-d7b72846b236",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:26.828361+05:30"
     },
     {
       "id": "929c6bc2-ebe8-4cad-ae95-12d267044caf",
       "variant_id": "bb5401d9-a7ac-429b-ab91-d57e70e8df17",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:14.354489+05:30"
     },
     {
       "id": "dd156195-f2dc-4722-9e91-7228b190d9af",
       "variant_id": "c271a62b-877d-4185-bad8-ce1f854eebf5",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:19.104103+05:30"
     },
     {
       "id": "62e55752-e6de-438b-9cde-b30d379f8a0f",
       "variant_id": "c6a4c07c-17ee-4b83-907b-1664445489ad",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:17.456850+05:30"
     },
     {
       "id": "653de7ea-6bcd-4530-81d5-40dfd213eb3f",
       "variant_id": "dd7de4e5-f3d2-4f3a-bb64-3edfa56d0e91",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:04.953268+05:30"
     },
     {
       "id": "c65c8603-5933-4fa6-8697-4e65b78bf5c4",
       "variant_id": "e7f8962d-3d37-4673-a9bf-4978cd448efa",
       "current_stock": 10,
       "reserved_stock": 0,
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "updated_at": "2026-10-29T19:18:15.592081+05:30"
     }
   ],
   "product_images": [
@@ -764,7 +848,8 @@
       "image_url": "/uploads/01f43480c193422181b66ecce35fb2f0.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.34 AM (1)",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:31.762351+05:30"
     },
     {
       "id": "d42c7219-84df-4df6-a520-0af9948ebd03",
@@ -773,7 +858,8 @@
       "image_url": "/uploads/21460e679dd54bd296df5a4c74b6fdab.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.36 AM",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:19.102597+05:30"
     },
     {
       "id": "43fed1bd-974b-4f9e-b671-91993b7e017c",
@@ -782,7 +868,8 @@
       "image_url": "/uploads/818170c5c8ff4667bb7e157c0dafc143.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.36 AM (1)",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:23.525359+05:30"
     },
     {
       "id": "4227060c-b4e0-4cd6-ac38-687c72ff9b06",
@@ -791,7 +878,8 @@
       "image_url": "/uploads/9b9b4de1d7924c12b69e623b2312ebda.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.35 AM (2)",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:25.723235+05:30"
     },
     {
       "id": "850b1db2-cd08-46d2-8dcc-d9cad5672a1b",
@@ -800,7 +888,8 @@
       "image_url": "/uploads/6d6a51606b944660b930e27b46f86ef4.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.35 AM (1)",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:26.826113+05:30"
     },
     {
       "id": "eae1af87-df57-4056-9059-b9360738bb1a",
@@ -809,7 +898,8 @@
       "image_url": "/uploads/9a821cba943b423998d471b7fc7ae350.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.34 AM (3)",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:29.025104+05:30"
     },
     {
       "id": "592dbb31-0308-4206-9ecf-adc72f5c0d80",
@@ -818,7 +908,8 @@
       "image_url": "/uploads/9f03d30f18e944138a6d62c208366a50.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.37 AM (1)",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:17.454814+05:30"
     },
     {
       "id": "108a08d0-dd2e-45cb-b5d0-821547dbdf54",
@@ -827,7 +918,8 @@
       "image_url": "/uploads/aaed974d7c8a472ead1de428774bf2c0.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.33 AM",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:30.675058+05:30"
     },
     {
       "id": "794618f1-b591-41fa-8af5-87ee21216ed2",
@@ -836,7 +928,8 @@
       "image_url": "/uploads/4320d402536f4af69fe8e2e36789ef04.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.34 AM (2)",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:30.103383+05:30"
     },
     {
       "id": "5af7828e-e0bd-4a40-99c9-34b894589fac",
@@ -845,7 +938,8 @@
       "image_url": "/uploads/867a12b4f3574730b531069affa87e99.png",
       "alt_text": "file_00000000e9d082088b47eceb364d9869",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:14.351484+05:30"
     },
     {
       "id": "b1e19d12-c05e-4972-88d4-957cec087125",
@@ -854,7 +948,8 @@
       "image_url": "/uploads/cdd04873e74841b2983b9932d0ebc24a.png",
       "alt_text": "file_0000000002bc8208be3219e4d0e42c71",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:07.210364+05:30"
     },
     {
       "id": "373e9909-744b-4518-b50f-2b0648ea6ae2",
@@ -863,7 +958,8 @@
       "image_url": "/uploads/78437239e2454be68fdb4bb32a041cb9.png",
       "alt_text": "Screenshot_20261029-162029_ChatGPT",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:04.944904+05:30"
     },
     {
       "id": "aade1d18-2787-40bb-ae8d-c95a804f8b73",
@@ -872,7 +968,8 @@
       "image_url": "/uploads/ddec48f6c53848129679ff7aa403d039.png",
       "alt_text": "file_0000000002bc8208be3219e4d0e42c71",
       "display_order": 1,
-      "is_main": false
+      "is_main": false,
+      "created_at": "2026-10-29T19:18:04.944904+05:30"
     },
     {
       "id": "7aa4262f-8cb3-463b-8660-3ebf35c6ac74",
@@ -881,7 +978,8 @@
       "image_url": "/uploads/4d082991a03a4651808a1476c261551d.png",
       "alt_text": "file_0000000014548208ae5b794df89a59cd",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:11.996811+05:30"
     },
     {
       "id": "6b2279ea-9443-401c-b99d-4405e9b42400",
@@ -890,7 +988,8 @@
       "image_url": "/uploads/fe75901d2f8e4022a88d9af519f8c826.png",
       "alt_text": "file_00000000e9d082088b47eceb364d9869",
       "display_order": 1,
-      "is_main": false
+      "is_main": false,
+      "created_at": "2026-10-29T19:18:11.996811+05:30"
     },
     {
       "id": "b590f29c-495f-4350-bc12-d31f991c93ac",
@@ -899,7 +998,8 @@
       "image_url": "/uploads/7294406f8dd14f18aff95b70993c2cfd.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.34 AM",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:27.929411+05:30"
     },
     {
       "id": "37f48b41-76fc-4e59-8a85-de7c5e445799",
@@ -908,7 +1008,8 @@
       "image_url": "/uploads/19d07277ae994e67bf18cf1615c19368.jpg",
       "alt_text": "IMG-20260923-WA2265",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:15.107157+05:30"
     },
     {
       "id": "0fd46a72-4fcb-4aca-8262-3abe188dd0dc",
@@ -917,7 +1018,8 @@
       "image_url": "/uploads/fbd337073391473cbd9e1c0429632a37.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.33 AM (1)",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:32.380602+05:30"
     },
     {
       "id": "20ae8d98-0fdf-4e57-9934-d51bccc51b05",
@@ -926,7 +1028,8 @@
       "image_url": "/uploads/7a2637157d6f42b3a072a387eb2e1945.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.36 AM (2)",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:21.570707+05:30"
     },
     {
       "id": "d77c2194-ad7d-4fdd-b4fc-7cc9ead20210",
@@ -935,7 +1038,8 @@
       "image_url": "/uploads/b7dc06812df846948e6cd08ce43c7f99.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.35 AM",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:24.617778+05:30"
     },
     {
       "id": "8c23eba6-354e-4ff4-af08-1eda62ca4e98",
@@ -944,7 +1048,8 @@
       "image_url": "/uploads/0f1d4e785cfc4b6e8454a138ccee4dcf.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.36 AM (3)",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:19.709034+05:30"
     },
     {
       "id": "2e66c1c1-0a11-466a-81c9-cb1b86ac6fac",
@@ -953,7 +1058,8 @@
       "image_url": "/uploads/ee8c73265b594d10b1327f37a153b45a.jpeg",
       "alt_text": "WhatsApp Image 2026-10-29 at 12.13.37 AM",
       "display_order": 0,
-      "is_main": true
+      "is_main": true,
+      "created_at": "2026-10-29T19:18:15.590065+05:30"
     }
   ],
   "banners": [
@@ -964,7 +1070,8 @@
       "destination_url": "/shop?category=sarees",
       "button_text": "Explore Collection",
       "display_order": 0,
-      "is_active": true
+      "is_active": true,
+      "created_at": "2026-10-29T11:06:09.603020+05:30"
     }
   ]
 }
